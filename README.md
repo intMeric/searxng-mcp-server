@@ -1,6 +1,6 @@
 # searxng-mcp-server
 
-A Model Context Protocol (MCP) server for SearXNG integration. Provides search tools for Claude Desktop.
+A Model Context Protocol (MCP) server for SearXNG integration. Provides search tools for MCP-compatible clients and applications.
 
 ## Requirements
 
